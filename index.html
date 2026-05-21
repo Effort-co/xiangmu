@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lin Yu | UI 设计师作品集</title>
+    <meta
+      name="description"
+      content="UI 设计师 Lin Yu 的个人作品集展示网站，涵盖产品界面、移动应用、设计系统和品牌体验案例。"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23171717'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700' fill='white'%3ELY%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Lin Yu 首页">
+        <span class="brand-mark">LY</span>
+        <span>Lin Yu</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#works">作品</a>
+        <a href="#profile">关于</a>
+        <a href="#process">流程</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <a class="header-cta" href="#contact">预约沟通</a>
+      <button class="menu-toggle" type="button" aria-label="打开导航" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">UI / UX Designer Portfolio</p>
+          <h1>把复杂产品，<br />设计成清晰、可信、<br />愿意反复使用的体验。</h1>
+          <p class="hero-text">
+            专注 B 端系统、移动应用与设计系统建设，从需求梳理到高保真交付，帮助产品在效率、审美与商业目标之间找到稳定平衡。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#works">查看作品</a>
+            <a class="button ghost" href="#profile">了解设计师</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="作品集精选界面预览">
+          <img
+            src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?auto=format&fit=crop&w=1200&q=80"
+            alt="设计工作台与界面草图"
+          />
+          <div class="floating-panel panel-top">
+            <span>Design System</span>
+            <strong>128 Components</strong>
+          </div>
+          <div class="floating-panel panel-bottom">
+            <span>Usability Score</span>
+            <strong>94%</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-strip" aria-label="设计经验数据">
+        <article>
+          <strong>6+</strong>
+          <span>年产品设计经验</span>
+        </article>
+        <article>
+          <strong>36</strong>
+          <span>个上线项目</span>
+        </article>
+        <article>
+          <strong>12</strong>
+          <span>行业场景覆盖</span>
+        </article>
+        <article>
+          <strong>4.9</strong>
+          <span>客户合作评分</span>
+        </article>
+      </section>
+
+      <section class="section works-section" id="works">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Works</p>
+          <h2>精选项目</h2>
+          <p>从业务后台到消费级应用，每个案例都围绕真实目标展开。</p>
+        </div>
+        <div class="filter-bar" aria-label="作品分类筛选">
+          <button class="filter active" type="button" data-filter="all">全部</button>
+          <button class="filter" type="button" data-filter="saas">SaaS</button>
+          <button class="filter" type="button" data-filter="mobile">移动端</button>
+          <button class="filter" type="button" data-filter="system">设计系统</button>
+          <button class="filter" type="button" data-filter="brand">品牌体验</button>
+        </div>
+        <div class="work-grid" data-work-grid></div>
+      </section>
+
+      <section class="section profile-section" id="profile">
+        <div class="profile-media">
+          <img
+            src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1000&q=80"
+            alt="设计团队讨论产品界面"
+          />
+        </div>
+        <div class="profile-copy">
+          <p class="eyebrow">About</p>
+          <h2>设计不是装饰界面，而是把决策路径变短。</h2>
+          <p>
+            我习惯从业务目标、用户任务和信息结构开始，再推进视觉语言、交互细节与组件沉淀。既能独立负责端到端设计，也能与产品、研发、运营一起把方案推到上线。
+          </p>
+          <div class="skill-list">
+            <span>产品体验诊断</span>
+            <span>信息架构</span>
+            <span>交互原型</span>
+            <span>高保真 UI</span>
+            <span>设计系统</span>
+            <span>可用性验证</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process-section" id="process">
+        <div class="section-heading compact">
+          <p class="eyebrow">Workflow</p>
+          <h2>合作流程</h2>
+        </div>
+        <div class="process-grid">
+          <article>
+            <span>01</span>
+            <h3>理解目标</h3>
+            <p>拆解业务目标、用户场景、功能边界和交付节奏。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>定义结构</h3>
+            <p>梳理页面层级、关键任务流、内容优先级和状态逻辑。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>设计验证</h3>
+            <p>输出原型、高保真界面与组件规范，快速对齐并迭代。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>交付落地</h3>
+            <p>整理标注、切图、变量和交互说明，协同研发上线。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>有新项目，来聊聊。</h2>
+          <p>适合产品改版、从 0 到 1 设计、后台系统体验升级、设计系统搭建等合作。</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            <span>姓名</span>
+            <input type="text" name="name" placeholder="你的姓名" required />
+          </label>
+          <label>
+            <span>邮箱</span>
+            <input type="email" name="email" placeholder="name@example.com" required />
+          </label>
+          <label>
+            <span>项目方向</span>
+            <select name="type" required>
+              <option value="">请选择</option>
+              <option>产品界面设计</option>
+              <option>移动应用设计</option>
+              <option>设计系统搭建</option>
+              <option>作品集咨询</option>
+            </select>
+          </label>
+          <label>
+            <span>需求简介</span>
+            <textarea name="message" placeholder="简单说说你的项目目标"></textarea>
+          </label>
+          <button class="button primary" type="submit">发送需求</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Lin Yu Portfolio</span>
+      <span>UI Design · UX Strategy · Design System</span>
+    </footer>
+
+    <dialog class="project-dialog" data-dialog>
+      <button class="dialog-close" type="button" aria-label="关闭项目详情" data-close>×</button>
+      <div class="dialog-body" data-dialog-body></div>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
